@@ -1,0 +1,100 @@
+/* .container{
+  background-color: aqua;
+}
+.main{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 500%;
+  
+} */
+ *{
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(104, 37, 31);
+ }
+ .navbar{
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  margin: 0 auto;
+  max-width: 600px;
+  border-bottom: 1px solid black;
+ }
+ .navbar h1{
+  color: rgb(6, 72, 72);
+ }
+ .navbar .links{
+  margin-left: auto;
+ }
+ .navbar a{
+  padding: 10px;
+  margin-left: 16px;
+  text-decoration: none;
+ }
+ .navbar a:hover{
+  color: rgb(7, 130, 130);
+ }
+ .Content{
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  font-size: 2rem;
+ }
+ .details{
+  background-color: aqua;
+  padding: 15px 10px;
+  margin: 10px auto;
+ }
+ .details:hover{
+  box-shadow: 3px 3px 10px rgb(30, 9, 9);
+ }
+ .details h2{
+  font-size: 2rem;
+  font-weight: bold;
+  color: rgb(14, 129, 229);
+  margin-bottom: 8px;
+ }
+ .details a {
+    text-decoration: none;
+
+ }
+ .Create{
+  width: 400px;
+  margin: 0 auto;
+  text-align: center;
+ }
+ .Create form lable{
+  text-align: left;
+  display: block;
+  font-size: 20px;
+
+ }
+ .Create  input, .Create textarea, .Create select{
+  width: 100%;
+  padding: 10px 5px;
+  margin: 15px 5px;
+  border: 2px solid blue;
+  box-sizing: border-box;
+  display: block;
+ }
+ .Create button{
+  font-size: 1rem;
+  padding: 9px;
+  border-radius: 40px;
+  background-color: rgb(255, 8, 8);
+  border: none;
+  color: white;
+  cursor: pointer;
+ }
+ .btn{
+  background-color: red;
+  padding: 8px;
+  color: white;
+  border: none;
+  border-radius: 30%;
+ cursor: pointer;
+ font-size: 1rem;
+ font-weight: bold;
+ }
